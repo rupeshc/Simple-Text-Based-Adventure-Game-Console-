@@ -1,0 +1,36 @@
+import java.util.Scanner;
+
+public class TextAdventureGame {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        System.out.println("=== Welcome to the Jungle Adventure! ===");
+        System.out.println("You are standing at the entrance of a dark jungle.");
+        System.out.println("Choose your path:");
+        System.out.println("1. Enter the jungle");
+        System.out.println("2. Run away");
+
+        int choice = sc.nextInt();
+
+        if (choice == 1) {
+            System.out.println("You bravely enter the jungle...");
+            System.out.println("You hear a growl! A tiger appears!");
+            System.out.println("What will you do?");
+            System.out.println("1. Fight the tiger");
+            System.out.println("2. Climb a tree");
+
+            int action = sc.nextInt();
+            if (action == 1) {
+                System.out.println("You try to fight... but the tiger is too strong. GAME OVER!");
+            } else if (action == 2) {
+                System.out.println("You climb a tree and escape safely! You WIN!");
+            } else {
+                System.out.println("Invalid choice. The tiger eats you. GAME OVER!");
+            }
+        } else if (choice == 2) {
+            System.out.println("You ran away safely, but missed the adventure.");
+        } else {
+            System.out.println("Invalid choice. Game ends.");
+        }
+        sc.close();
+    }
+}
